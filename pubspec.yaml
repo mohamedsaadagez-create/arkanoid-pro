@@ -1,0 +1,26 @@
+name: arkanoid_pro_ready
+description: Professional Arkanoid-style game skeleton built with Flutter + Flame.
+publish_to: "none"
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.6.0
+  shared_preferences: ^2.0.15
+  audioplayers: ^2.0.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+    - assets/images/paddle.png
+    - assets/images/ball.png
+    - assets/images/brick_red.png
+    - assets/images/brick_blue.png
+    - assets/images/power_expand.png
+    - assets/audio/break.wav
+    - assets/audio/hit.wav
+    - assets/audio/life.wav
